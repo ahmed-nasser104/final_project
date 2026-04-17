@@ -111,7 +111,7 @@ function performLogin(email, password) {
     } else {
       showLoginNotification("Redirecting to home page...", "success");
       setTimeout(() => {
-        window.location.href = "index.html";
+        window.location.href = "home.html";
       }, 800);
     }
   }, 700);
