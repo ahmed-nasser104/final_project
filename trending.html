@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Store - GameVault</title>
-    <link rel="stylesheet" href="../styles/main.css" />
-    <link rel="stylesheet" href="../styles/store.css" />
+    <title>Trending - NEON NEXUS</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/trending.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -21,10 +21,10 @@
         <a href="index.html" class="nav-item" data-page="home">
           <i class="fas fa-home"></i> Library
         </a>
-        <a href="store.html" class="nav-item active" data-page="store">
+        <a href="store.html" class="nav-item" data-page="store">
           <i class="fas fa-shopping-cart"></i> Store
         </a>
-        <a href="trending.html" class="nav-item" data-page="trending">
+        <a href="trending.html" class="nav-item active" data-page="trending">
           <i class="fas fa-fire"></i> Trending
         </a>
         <a href="friends.html" class="nav-item" data-page="friends">
@@ -42,9 +42,9 @@
     
     <header class="top-nav">
       <div class="nav-breadcrumb">
-        <span class="breadcrumb-item">NEON NEXUS</span>
+        <span class="breadcrumb-item">GameVault</span>
         <span class="breadcrumb-divider">/</span>
-        <span class="breadcrumb-item">STORE</span>
+        <span class="breadcrumb-item">TRENDING</span>
       </div>
       <div class="nav-search">
         <input
@@ -78,127 +78,89 @@
       <section class="page-hero">
         <div class="page-hero-content">
           <div class="hero-label">
-            <span class="label-tag">EXPLORATION</span>
+            <span class="label-tag">LIVE EVENT</span>
+            <span class="label-tag secondary">Summer Championship Series</span>
           </div>
-          <h1 class="page-title">Discover Your Next<br />Favorite Game</h1>
+          <h1 class="page-title">Trending Now</h1>
           <p class="page-description">
-            Browse our extensive collection of games, from indie gems to AAA
-            blockbusters. Find the perfect game for your next adventure.
+            The pulse of the Nexus. Explore the most captivating millions across
+            the globe right now.
           </p>
         </div>
       </section>
 
       
-      <section class="trending-now">
+      <section class="power-rankings">
         <div class="section-header">
-          <h2>Trending Now</h2>
-          <a class="view-all" href="store-all.html">View All ></a>
-        </div>
-        <div class="products-grid-4">
-          <div class="product-card game-card">
-            <div class="product-image">
-              <img
-                src="../assets/rdr2-1280-1540463019272_160w.jpg"
-                alt="Red Dead Redemption 2"
-              />
-              <span class="price-tag">$59.99</span>
-            </div>
-            <div class="product-info">
-              <h3>Red Dead Redemption 2</h3>
-              <div class="rating">★★★★★ (4.5)</div>
-            </div>
-            <button class="btn btn-small btn-primary">
-              <i class="fas fa-shopping-cart"></i> ADD TO CART
-            </button>
+          <h2><i class="fas fa-trophy"></i> Global Power Rankings</h2>
+          <div class="ranking-tabs">
+            <button class="tab-btn active">TODAY</button>
+            <button class="tab-btn">THIS WEEK</button>
           </div>
+        </div>
 
-          <div class="product-card game-card">
-            <div class="product-image">
+        <div class="rankings-grid">
+          <div class="ranking-card featured">
+            <div class="ranking-number">01</div>
+            <div class="ranking-image">
               <img
-                src="../assets/maxresdefault.jpg"
+                src="assets/maxresdefault.jpg"
                 alt="EA Sports FC 26"
               />
-              <span class="price-tag">$44.00</span>
             </div>
-            <div class="product-info">
+            <div class="ranking-info">
               <h3>EA Sports FC 26</h3>
-              <div class="rating">★★★★☆ (4.4)</div>
+              <div class="ranking-stats">
+                <span>ↁE11.8%</span>
+                <span>1000 Players</span>
+              </div>
             </div>
-            <button class="btn btn-small btn-primary">
-              <i class="fas fa-shopping-cart"></i> ADD TO CART
-            </button>
           </div>
 
-          <div class="product-card game-card">
-            <div class="product-image">
+          <div class="ranking-card featured">
+            <div class="ranking-number">02</div>
+            <div class="ranking-image">
               <img
-                src="../assets/1670549.jpg"
+                src="assets/1670549.jpg"
                 alt="Grand Theft Auto V"
               />
-              <span class="price-tag">$19.99</span>
             </div>
-            <div class="product-info">
+            <div class="ranking-info">
               <h3>Grand Theft Auto V</h3>
-              <div class="rating">★★★★★ (4.8)</div>
+              <div class="ranking-stats">
+                <span>ↁE6.2%</span>
+                <span>500 Players</span>
+              </div>
             </div>
-            <button class="btn btn-small btn-primary">
-              <i class="fas fa-shopping-cart"></i> ADD TO CART
-            </button>
           </div>
 
-          <div class="product-card game-card">
-            <div class="product-image">
+          <div class="ranking-card featured">
+            <div class="ranking-number">03</div>
+            <div class="ranking-image">
               <img
-                src="../assets/22ac9450fc473af4a399876965972a5f.jpg"
-                alt="Ghost rider Poster"
+                src="assets/22ac9450fc473af4a399876965972a5f.jpg"
+                alt="Ghost Rider Poster"
               />
-              <span class="price-tag">$14.99</span>
             </div>
-            <div class="product-info">
+            <div class="ranking-info">
               <h3>Ghost Rider </h3>
-              <div class="rating">★★★★☆ (4.3)</div>
+              <div class="ranking-stats">
+                <span>ↁE2.5%</span>
+                <span>150 Players</span>
+              </div>
             </div>
-            <button class="btn btn-small btn-primary">
-              <i class="fas fa-shopping-cart"></i> ADD TO CART
-            </button>
           </div>
         </div>
-      </section>
 
+        
       
-      <section class="library-section">
-        <div class="section-header">
-          <h2>Your Library is Waiting</h2>
-          <button class="view-all">BROWSE LIBRARY</button>
-        </div>
-        <div class="library-content">
-          <div class="library-image">
-            <img
-              src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600&h=400&fit=crop"
-              alt="Library Showcase"
-            />
-          </div>
-          <div class="library-info">
-            <h3> Take Your Collection!</h3>
-            <p>
-              Access all your games across devices. Your progress, achievements,
-              and friends list travel with you. Experience seamless gaming
-              wherever you go.
-            </p>
-            <button class="btn btn-primary">
-              <i class="fas fa-book"></i> BROWSE LIBRARY
-            </button>
-          </div>
-        </div>
-      </section>
 
       
       <section class="newsletter-section">
         <div class="newsletter-content">
-          <h2>Stay Updated</h2>
+          <h2>Stay in the Loop</h2>
           <p>
-            Never miss a deal or new release. Subscribe to our newsletter for
-            exclusive offers and gaming news.
+            Get alerts for trending games, Never miss the action.
           </p>
           <div class="newsletter-form">
             <input
@@ -252,7 +214,7 @@
       </div>
     </div>
 
-    <script src="../scriptes/main.js"></script>
+    <script src="scriptes/main.js"></script>
   </body>
 </html>
 
