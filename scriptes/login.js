@@ -1,8 +1,3 @@
-/* ============================================
-   NEON NEXUS - Login Page JavaScript
-   ============================================ */
-
-// ============= DOM Elements =============
 const loginForm = document.querySelector("#loginForm");
 const emailInput = document.querySelector("#username");
 const passwordInput = document.querySelector("#password");
@@ -109,7 +104,7 @@ function performLogin(email, password) {
         window.location.href = "dashboard.html";
       }, 800);
     } else {
-      showLoginNotification("Redirecting to home page...", "success");
+      showLoginNotification("Redirecting to user dashboard...", "success");
       setTimeout(() => {
         window.location.href = "home.html";
       }, 800);
